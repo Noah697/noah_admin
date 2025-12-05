@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Hans peter",
+        "master": true,
+        "role": "superadmin",
+        "providers": {
+            "steam": { "identifier": "steam:76561199273588552" },
+            "discord": { "identifier": "discord:783315515682455584" },
+            "citizenfx": { "identifier": "fivem:9369654" }
+        }
+    },
+    {
+        "name": "ModUser",
+        "master": false,
+        "role": "mod",
+        "providers": {
+            "discord": { "identifier": "discord:987654321098765432" }
+        }
+    }
+]
